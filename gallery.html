@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Sacred Heart Girls High School Treeza Town</title>
+  <meta name="description" content="Explore campus moments, modern science laboratories, academic honors, sports tournaments, and student life at Sacred Heart Girls High School Treeza Town.">
+  <meta property="og:title" content="Photo Gallery | Sacred Heart Girls High School Treeza Town">
+  <meta property="og:description" content="Visual showcase of campus life, classrooms, girl guides, sports, and educational milestones.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo_school.jpg">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <!-- <div class="topbar" id="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <span class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Main Campus Road, Treeza Town</span>
+        <a href="tel:+924237894521" class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> +92 42 3789 4521</a>
+        <a href="mailto:info@sacredhearttreezatown.edu.pk" class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> info@sacredhearttreezatown.edu.pk</a>
+      </div>
+      <div class="topbar-links">
+        <span class="topbar-badge">Admissions 2026 Open</span>
+        <a href="admission-form.html" style="color: var(--color-gold); font-weight: 700;">Apply Online &rarr;</a>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- Header & Sticky Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand-link" aria-label="Sacred Heart Girls High School Treeza Town Home">
+        <img src="assets/images/logo_school.jpg" alt="Sacred Heart Girls High School Logo" class="school-logo">
+        <div class="brand-text">
+          <span class="brand-title">Sacred Heart <span class="highlight-red">Girls High School</span></span>
+          <span class="brand-subtitle">Treeza Town • Estd 1968</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="primaryNavigation" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="why-are-we.html" class="nav-link">Why Choose Us</a>
+        <a href="academics.html" class="nav-link">Academics</a>
+        <!-- <a href="classes.html" class="nav-link">Classes</a> -->
+        <a href="activities.html" class="nav-link">Activities</a>
+        <a href="admissions.html" class="nav-link">Admissions</a>
+        <!-- <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="news.html" class="nav-link">News</a> -->
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <div class="nav-cta">
+          <a href="admission-form.html" class="btn btn-primary btn-sm">Apply Now</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="nav-toggle" id="navToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+        <div class="hamburger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero" id="galleryHero">
+    <div class="container page-hero-content">
+      <span class="page-hero-tag">Campus Life in Focus</span>
+      <h1 class="page-hero-title">Photo & Moments Gallery</h1>
+      <p class="page-hero-desc">
+        A photographic window into the daily life, academic excellence, scientific discovery, sports achievements, and vibrant traditions of Sacred Heart Girls High School Treeza Town.
+      </p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <span>Photo Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Gallery Section -->
+  <section class="section-padding bg-light" id="gallerySection">
+    <div class="container">
+      
+      <!-- Category Filter Tabs -->
+      <nav class="filter-bar" aria-label="Gallery Category Filters" id="galleryFilterNav">
+        <button type="button" class="filter-btn active" data-filter="all">
+          <span>All</span>
+          <span class="filter-count">16</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="school">
+          <span>School</span>
+          <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="students">
+          <span>Students</span>
+          <span class="filter-count">2</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="classrooms">
+          <span>Classrooms</span>
+          <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="sports">
+          <span>Sports</span>
+          <span class="filter-count">2</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="activities">
+          <span>Activities</span>
+          <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="events">
+          <span>Events</span>
+          <span class="filter-count">3</span>
+        </button>
+      </nav>
+
+      <!-- Responsive Dynamic Masonry / Grid Gallery Container -->
+      <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+        <!-- Dynamically rendered by js/gallery.js from data/gallery.json -->
+        <div style="grid-column: 1 / -1; text-align: center; padding: 4rem 1.5rem;">
+          <p style="color: var(--color-gray); font-size: 1.05rem;">Loading campus photo gallery...</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Premium Responsive Lightbox Modal -->
+  <div id="galleryLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo Lightbox Viewer">
+    <div class="lightbox-wrapper">
+      
+      <!-- Lightbox Header Controls -->
+      <div class="lightbox-topbar">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span id="lightboxCategory" class="gallery-category-pill" style="font-size: 0.8rem;">School</span>
+          <span id="lightboxCounter" class="lightbox-counter-badge">Photo 1 of 16</span>
+        </div>
+        <button type="button" id="lightboxCloseBtn" class="lightbox-close-btn" aria-label="Close Lightbox (Esc)">&times;</button>
+      </div>
+
+      <!-- Main Stage with Image & Navigation -->
+      <div class="lightbox-main-stage">
+        <button type="button" id="lightboxPrevBtn" class="lightbox-nav-btn prev-btn" aria-label="Previous Photo (Left Arrow)">&#10094;</button>
+        
+        <img id="lightboxImg" class="lightbox-img" src="assets/images/gallery/campus-1.jpg" alt="Sacred Heart School Gallery Photo">
+        
+        <button type="button" id="lightboxNextBtn" class="lightbox-nav-btn next-btn" aria-label="Next Photo (Right Arrow)">&#10095;</button>
+      </div>
+
+      <!-- Bottom Caption & Description Panel -->
+      <div class="lightbox-bottom-panel">
+        <div class="lightbox-text-info">
+          <h2 id="lightboxTitle" class="lightbox-title">Main Campus Building & Historic Clocktower</h2>
+          <p id="lightboxCaption" class="lightbox-caption-text">Our serene, secure, and green campus located in the heart of Treeza Town, established in 1968.</p>
+        </div>
+        <div class="lightbox-help-hint">
+          <span><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14" style="vertical-align: -2px; margin-right: 4px;"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="M6 8h.001"></path><path d="M10 8h.001"></path><path d="M14 8h.001"></path><path d="M18 8h.001"></path><path d="M8 12h.001"></path><path d="M12 12h.001"></path><path d="M16 12h.001"></path><path d="M18 16H6"></path></svg>Use <kbd style="background: rgba(255,255,255,0.15); padding: 2px 6px; border-radius: 4px;">&larr;</kbd> <kbd style="background: rgba(255,255,255,0.15); padding: 2px 6px; border-radius: 4px;">&rarr;</kbd> or swipe on mobile</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Consistent Site Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="assets/images/logo_school.jpg" alt="Sacred Heart Crest" class="footer-logo" width="50" height="50" loading="lazy">
+            <span class="footer-school-name">Sacred Heart Girls High School<br><span style="color: var(--color-gold); font-size: 0.9rem;">Treeza Town</span></span>
+          </div>
+          <p class="footer-desc">
+            A distinguished girls' educational institution in Treeza Town dedicated to intellectual vigor, moral integrity, and empowering young women since 1968.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook"><svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube"><svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram"><svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="mailto:info@sacredhearttreezatown.edu.pk" class="social-icon-btn" aria-label="Email"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="16" height="16"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="why-are-we.html" class="footer-link">Why Are We</a>
+            <a href="academics.html" class="footer-link">Academics</a>
+            <a href="admissions.html" class="footer-link">Admissions</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Explore</h3>
+          <div class="footer-links">
+            <a href="gallery.html" class="footer-link">Photo Gallery</a>
+            <a href="news.html" class="footer-link">News & Events</a>
+            <a href="contact.html" class="footer-link">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Campus Information</h3>
+          <div class="footer-contact-item">
+            <span class="contact-icon"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+            <span>Main Campus Road, Treeza Town</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span>
+            <span>+92 42 3789 4521 / +92 300 1234567</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="16" height="16"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span>
+            <span>info@sacredhearttreezatown.edu.pk</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+            <span>Mon–Fri: 7:30 AM – 2:30 PM<br>Sat: 8:00 AM – 12:30 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span class="current-year">2026</span> <strong>Sacred Heart Girls High School Treeza Town</strong>. All Rights Reserved.
+        </div>
+        <div style="display: flex;">
+          <img src="./assets/images/AT_logo.png" alt="" height="30px" width="30px" style="margin-right: 0.5rem;">
+          <span>Designed & Developed by <a href="https://arewstech.vercel.app/" target="_blank" rel="noopener" style="color: var(--color-primary-red); font-weight: 600;">AREWSTECH</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

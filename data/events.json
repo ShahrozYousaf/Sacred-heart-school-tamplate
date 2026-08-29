@@ -1,0 +1,57 @@
+[
+  {
+    "id": "event-1",
+    "title": "Annual Science & Technology Innovation Expo 2026",
+    "category": "Academic & STEM",
+    "date": "September 18, 2026",
+    "time": "9:00 AM - 2:00 PM",
+    "venue": "School Main Auditorium & Quadrangle",
+    "audience": "Students, Parents & Guest Judges",
+    "description": "Over 80 working scientific models, renewable energy prototypes, robotic demonstrations, and biological research exhibits presented by Grade 6 to 10 scholars.",
+    "status": "Upcoming"
+  },
+  {
+    "id": "event-2",
+    "title": "Grand Parent-Teacher Orientation & Progress Conference",
+    "category": "Parental Engagement",
+    "date": "October 05, 2026",
+    "time": "8:30 AM - 1:30 PM",
+    "venue": "Academic Blocks A & B",
+    "audience": "All Registered Parents and Class Mentors",
+    "description": "Comprehensive one-on-one reviews of mid-term academic performance, behavioral progress, personalized learning plans, and board strategy sessions.",
+    "status": "Upcoming"
+  },
+  {
+    "id": "event-3",
+    "title": "Annual Inter-House Sports Gala & Athletics Championship",
+    "category": "Sports",
+    "date": "November 14, 2026",
+    "time": "8:00 AM - 3:00 PM",
+    "venue": "Sacred Heart Sports Arena",
+    "audience": "Whole School Community & Alumni",
+    "description": "March past, track & field events, relay races, badminton finals, gymnastics routines, and trophy celebrations between Red, Green, Gold, and Blue Houses.",
+    "status": "Upcoming"
+  },
+  {
+    "id": "event-4",
+    "title": "Feast Day of the Sacred Heart & Founder's Celebration",
+    "category": "Cultural & Moral",
+    "date": "December 10, 2026",
+    "time": "9:30 AM - 1:00 PM",
+    "venue": "School Chapel & Assembly Grounds",
+    "audience": "Faculty, Staff, Students & Distinguished Guests",
+    "description": "Special thanksgiving service, musical choral performances, theatrical re-enactment of school heritage, and presentation of the Long-Service awards.",
+    "status": "Upcoming"
+  },
+  {
+    "id": "event-5",
+    "title": "Matriculation Mock Exam Series & Pre-Board Preparation",
+    "category": "Examinations",
+    "date": "January 12, 2027",
+    "time": "8:00 AM - 11:30 AM",
+    "venue": "Examination Halls",
+    "audience": "Grade 9 & 10 Students",
+    "description": "Rigorous board-simulation examinations under standardized time constraints with detailed feedback reports and faculty remediation tutorials.",
+    "status": "Scheduled"
+  }
+]

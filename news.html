@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News, Events & Announcements | Sacred Heart Girls High School Treeza Town</title>
+  <meta name="description" content="Stay informed with the latest news, academic distinctions, upcoming school events, examination datesheets, and administrative announcements at Sacred Heart Girls High School Treeza Town.">
+  <meta property="og:title" content="News, Events & Announcements | Sacred Heart Girls High School Treeza Town">
+  <meta property="og:description" content="Official bulletin, upcoming calendar events, student achievements, and circulars for parents and students.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo_school.jpg">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="topbar" id="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-info">
+        <span class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Main Campus Road, Treeza Town</span>
+        <a href="tel:+924237894521" class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> +92 42 3789 4521</a>
+        <a href="mailto:info@sacredhearttreezatown.edu.pk" class="topbar-item"><svg class="svg-icon svg-icon-stroke" viewBox="0 0 24 24" width="14" height="14"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> info@sacredhearttreezatown.edu.pk</a>
+      </div>
+      <div class="topbar-links">
+        <span class="topbar-badge">Admissions 2026 Open</span>
+        <a href="admission-form.html" style="color: var(--color-gold); font-weight: 700;">Apply Online &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Sticky Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand-link" aria-label="Sacred Heart Girls High School Treeza Town Home">
+        <img src="assets/images/logo_school.jpg" alt="Sacred Heart Girls High School Logo" class="school-logo">
+        <div class="brand-text">
+          <span class="brand-title">Sacred Heart <span class="highlight-red">Girls High School</span></span>
+          <span class="brand-subtitle">Treeza Town • Estd 1968</span>
+        </div>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="nav-menu" id="primaryNavigation" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="why-are-we.html" class="nav-link">Why Choose Us</a>
+        <a href="academics.html" class="nav-link">Academics</a>
+        <a href="classes.html" class="nav-link">Classes</a>
+        <a href="activities.html" class="nav-link">Activities</a>
+        <a href="admissions.html" class="nav-link">Admissions</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="news.html" class="nav-link active">News</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <div class="nav-cta">
+          <a href="admission-form.html" class="btn btn-primary btn-sm">Apply Now</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="nav-toggle" id="navToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+        <div class="hamburger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="page-hero" id="newsHero">
+    <div class="container page-hero-content">
+      <span class="page-hero-tag">Campus News & Happenings</span>
+      <h1 class="page-hero-title">News, Events & Announcements</h1>
+      <p class="page-hero-desc">
+        Explore recent milestones, academic triumphs, upcoming school events, and official administrative notices from Sacred Heart Girls High School Treeza Town.
+      </p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <span>News & Events</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Featured News Section -->
+  <section class="section-padding bg-white" id="featuredNewsSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag tag-red">Campus Highlights</span>
+        <h2 class="section-title">Featured Stories & Spotlights</h2>
+        <p class="section-subtitle">Key achievements and major institutional milestones shaping our vibrant educational community.</p>
+      </div>
+
+      <!-- Dynamically populated by js/news.js -->
+      <div id="featuredNewsContainer" aria-live="polite">
+        <div style="text-align: center; padding: 2rem; color: var(--color-gray);">
+          <p>Loading featured stories...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Latest News & Category Filter Section -->
+  <section class="section-padding bg-light" id="latestNewsSection">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-tag tag-green">Bulletin Board</span>
+        <h2 class="section-title">Latest News & Updates</h2>
+        <p class="section-subtitle">Filter by category or search for articles, announcements, and achievements.</p>
+      </div>
+
+      <!-- Filter Controls & Search Bar -->
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; margin-bottom: 2.25rem; flex-wrap: wrap;">
+        
+        <!-- Category Filter Tabs -->
+        <nav class="filter-bar" style="margin-bottom: 0;" aria-label="News Category Filters" id="newsCategoryFilters">
+          <button type="button" class="filter-btn news-filter-btn active" data-filter="all">
+            <span>All</span>
+            <span class="filter-count">10</span>
+          </button>
+          <button type="button" class="filter-btn news-filter-btn" data-filter="news">
+            <span>News</span>
+            <span class="filter-count">2</span>
+          </button>
+          <button type="button" class="filter-btn news-filter-btn" data-filter="events">
+            <span>Events</span>
+            <span class="filter-count">2</span>
+          </button>
+          <button type="button" class="filter-btn news-filter-btn" data-filter="announcements">
+            <span>Announcements</span>
+            <span class="filter-count">3</span>
+          </button>
+          <button type="button" class="filter-btn news-filter-btn" data-filter="achievements">
+            <span>Achievements</span>
+            <span class="filter-count">3</span>
+          </button>
+        </nav>
+
+        <!-- Search Input -->
+        <div class="news-search-box" style="position: relative; min-width: 280px; max-width: 380px; width: 100%;">
+          <span class="search-input-icon" data-icon="search"></span>
+          <input type="text" 
+                 id="newsSearchInput" 
+                 class="form-control has-leading-icon" 
+                 placeholder="Search articles, tags, topics..." 
+                 aria-label="Search news articles">
+          <button type="button" 
+                  id="newsSearchClearBtn" 
+                  style="display: none; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; font-size: 1.1rem; color: #94a3b8; cursor: pointer;" 
+                  aria-label="Clear search query">&times;</button>
+        </div>
+
+      </div>
+
+      <!-- Dynamic News Cards Grid -->
+      <div class="news-cards-grid" id="newsGridContainer" aria-live="polite">
+        <!-- Rendered dynamically by js/news.js -->
+        <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+          <p style="color: var(--color-gray);">Loading news articles...</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. Upcoming Events Section -->
+  <section class="section-padding bg-white" id="upcomingEventsSection">
+    <div class="container" style="max-width: 1000px;">
+      <div class="section-header">
+        <span class="section-tag tag-gold">Academic & Co-Curricular Calendar</span>
+        <h2 class="section-title">Upcoming School Events</h2>
+        <p class="section-subtitle">Key dates, science exhibitions, sports championships, and parent conferences for the current academic session.</p>
+      </div>
+
+      <!-- Dynamically populated event cards -->
+      <div class="events-list-container" id="upcomingEventsContainer">
+        <!-- Rendered by js/news.js from data/events.json -->
+        <div style="text-align: center; padding: 2rem; color: var(--color-gray);">
+          <p>Loading upcoming events...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. School Announcements Section -->
+  <section class="section-padding bg-light" id="announcementsSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag tag-red">Official Notices & Circulars</span>
+        <h2 class="section-title">School Announcements</h2>
+        <p class="section-subtitle">Administrative notifications, datesheets, uniform regulations, and admission schedules.</p>
+      </div>
+
+      <!-- Dynamically populated announcement cards -->
+      <div class="announcements-grid" id="announcementsContainer">
+        <!-- Rendered by js/news.js -->
+        <div style="grid-column: 1 / -1; text-align: center; padding: 2rem; color: var(--color-gray);">
+          <p>Loading announcements...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Article & Event Detail Modal -->
+  <div id="articleDetailModal" class="article-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="News Article Details">
+    <div class="article-modal-dialog">
+      
+      <!-- Modal Header -->
+      <div class="article-modal-header">
+        <span id="articleModalBadge" class="badge badge-category-news">News</span>
+        <button type="button" id="articleModalCloseBtn" class="article-modal-close" aria-label="Close Article (Esc)">&times;</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="article-modal-body">
+        <h2 id="articleModalTitle" class="article-modal-title">Article Title</h2>
+        
+        <div class="article-modal-meta">
+          <span id="articleModalMetaDate" class="icon-inline"><span data-icon="calendar"></span> <strong>Published:</strong> August 20, 2026</span>
+          <span id="articleModalMetaAuthor" class="icon-inline"><span data-icon="pen"></span> <strong>Issued by:</strong> Academic Directorate</span>
+          <span id="articleModalMetaReadTime" class="icon-inline"><span data-icon="clock"></span> 3 min read</span>
+        </div>
+
+        <div id="articleModalImageWrap" class="article-modal-img-wrap">
+          <img id="articleModalImage" src="assets/images/gallery/academics-1.jpg" alt="Article Cover Photo">
+        </div>
+
+        <div id="articleModalContent" class="article-modal-prose">
+          <!-- Article HTML rendered dynamically -->
+        </div>
+
+        <div id="articleModalTags" class="article-modal-tags">
+          <!-- Tag pills rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="article-modal-footer">
+        <span style="font-size: 0.85rem; color: var(--color-gray);">Sacred Heart Girls High School Treeza Town</span>
+        <button type="button" id="articleModalCloseFooterBtn" class="btn btn-primary btn-sm">Close Article</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Consistent Site Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="assets/images/logo_school.jpg" alt="Sacred Heart Crest" class="footer-logo" width="50" height="50" loading="lazy">
+            <span class="footer-school-name">Sacred Heart Girls High School<br><span style="color: var(--color-gold); font-size: 0.9rem;">Treeza Town</span></span>
+          </div>
+          <p class="footer-desc">
+            A distinguished girls' educational institution in Treeza Town dedicated to intellectual vigor, moral integrity, and empowering young women since 1968.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook"><span data-icon="facebook"></span></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube"><span data-icon="youtube"></span></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram"><span data-icon="instagram"></span></a>
+            <a href="mailto:info@sacredhearttreezatown.edu.pk" class="social-icon-btn" aria-label="Email"><span data-icon="mail"></span></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="why-are-we.html" class="footer-link">Why Are We</a>
+            <a href="academics.html" class="footer-link">Academics</a>
+            <a href="admissions.html" class="footer-link">Admissions</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Explore</h3>
+          <div class="footer-links">
+            <a href="gallery.html" class="footer-link">Photo Gallery</a>
+            <a href="news.html" class="footer-link">News & Events</a>
+            <a href="contact.html" class="footer-link">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Campus Information</h3>
+          <div class="footer-contact-item">
+            <span class="contact-icon" data-icon="location"></span>
+            <span>Main Campus Road, Treeza Town</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" data-icon="phone"></span>
+            <span>+92 42 3789 4521 / +92 300 1234567</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" data-icon="mail"></span>
+            <span>info@sacredhearttreezatown.edu.pk</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" data-icon="clock"></span>
+            <span>Mon–Fri: 7:30 AM – 2:30 PM<br>Sat: 8:00 AM – 12:30 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span class="current-year">2026</span> <strong>Sacred Heart Girls High School Treeza Town</strong>. All Rights Reserved.
+        </div>
+        <div style="display: flex;">
+          <img src="./assets/images/AT_logo.png" alt="" height="30px" width="30px" style="margin-right: 0.5rem;">
+          <span>Designed & Developed by <a href="https://arewstech.vercel.app/" target="_blank" rel="noopener" style="color: var(--color-primary-red); font-weight: 600;">AREWSTECH</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/news.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

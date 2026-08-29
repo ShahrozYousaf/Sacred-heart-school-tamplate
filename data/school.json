@@ -1,0 +1,61 @@
+{
+  "name": "SAcred Heart Girls High School Treeza Town",
+  "shortName": "Sacred Heart High School",
+  "tagline": "Virtue, Wisdom, and Excellence in Girls' Education",
+  "established": "1968",
+  "motto": "Cor Meum Tibi Offero (To Learn, To Lead, To Serve)",
+  "location": {
+    "address": "Treeza Town, Main Campus Road",
+    "city": "Treeza Town",
+    "region": "Punjab",
+    "country": "Pakistan",
+    "postalCode": "54000"
+  },
+  "contact": {
+    "phone": "+92 42 3789 4521",
+    "alternatePhone": "+92 42 3789 4522",
+    "admissionsPhone": "+92 300 8472910",
+    "email": "info@sacredhearttreezatown.edu.pk",
+    "admissionsEmail": "admissions@sacredhearttreezatown.edu.pk",
+    "principalEmail": "principal@sacredhearttreezatown.edu.pk",
+    "officeHours": "Monday - Friday: 7:30 AM - 2:30 PM | Saturday: 8:00 AM - 12:30 PM"
+  },
+  "socials": {
+    "facebook": "https://facebook.com/sacredhearttreezatown",
+    "instagram": "https://instagram.com/sacredheartgirls",
+    "youtube": "https://youtube.com/@sacredhearttreezatown",
+    "linkedin": "https://linkedin.com/school/sacred-heart-girls-treeza-town"
+  },
+  "stats": [
+    { "value": "55+", "label": "Years of Academic Heritage" },
+    { "value": "100%", "label": "Matric Board Success Rate" },
+    { "value": "1,400+", "label": "Enrolled Girl Students" },
+    { "value": "75+", "label": "Qualified Faculty Mentors" },
+    { "value": "18:1", "label": "Student-to-Teacher Ratio" },
+    { "value": "25+", "label": "Clubs & Sports Teams" }
+  ],
+  "principal": {
+    "name": "Sr. Margaret Theresa",
+    "designation": "Principal & Head of Institution",
+    "qualifications": "M.Ed., M.A. English Literature, 28 Years in Educational Leadership",
+    "message": "Welcome to SAcred Heart Girls High School Treeza Town. For over five decades, our institution has stood as a beacon of academic rigor, moral fortitude, and compassionate leadership. We believe in nurturing not just intellectually capable young women, but ethical citizens of profound character and empathy who lead with confidence."
+  },
+  "values": [
+    {
+      "title": "Academic Rigor",
+      "desc": "A student-centric pedagogy fostering critical thinking, research acumen, and distinction in board examinations."
+    },
+    {
+      "title": "Moral & Ethical Integrity",
+      "desc": "Instilling timeless values of honesty, empathy, respect, and social responsibility in every girl."
+    },
+    {
+      "title": "Empowered Leadership",
+      "desc": "Providing platforms for public speaking, student council leadership, and scientific innovation."
+    },
+    {
+      "title": "Holistic Development",
+      "desc": "Balancing academic mastery with athletic sportsmanship, performing arts, and community service."
+    }
+  ]
+}

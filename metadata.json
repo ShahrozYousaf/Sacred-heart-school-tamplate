@@ -1,0 +1,6 @@
+{
+  "name": "Sacred Heart Girls High School Treeza Town",
+  "description": "Official website of Sacred Heart Girls High School Treeza Town - Empowering young women through academic excellence, moral leadership, and holistic education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

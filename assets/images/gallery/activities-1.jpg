@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A80F16"/>
+      <stop offset="100%" stop-color="#D71920"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+
+  <circle cx="750" cy="50" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="50" cy="450" r="180" fill="rgba(244,196,0,0.08)"/>
+
+  <rect x="60" y="60" width="180" height="34" rx="17" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <text x="150" y="82" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.2">
+    ARTS & CULTURE
+  </text>
+
+  <g filter="url(#shadow)" transform="translate(400, 230)">
+    <circle cx="0" cy="0" r="70" fill="rgba(255,255,255,0.15)" stroke="rgba(244,196,0,0.8)" stroke-width="3"/>
+    <svg x="-38" y="-38" width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13.5" cy="6.5" r=".5" fill="#FFFFFF"/><circle cx="17.5" cy="10.5" r=".5" fill="#FFFFFF"/><circle cx="8.5" cy="7.5" r=".5" fill="#FFFFFF"/><circle cx="6.5" cy="12.5" r=".5" fill="#FFFFFF"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.12 0-.92.75-1.67 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/>
+    </svg>
+  </g>
+
+  <text x="400" y="360" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    Fine Arts, Painting & Calligraphy Guild
+  </text>
+  <text x="400" y="395" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" fill="rgba(255,255,255,0.88)" text-anchor="middle">
+    Expressing Creativity & Traditional Artistry
+  </text>
+  <text x="400" y="440" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#F4C400" letter-spacing="2" text-anchor="middle">
+    SACRED HEART GIRLS HIGH SCHOOL • TREEZA TOWN
+  </text>
+</svg>

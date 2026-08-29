@@ -1,0 +1,162 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Main Campus Building & Historic Clocktower",
+    "category": "school",
+    "categoryLabel": "School",
+    "image": "assets/images/gallery/campus-1.jpg",
+    "alt": "Main campus building facade of Sacred Heart Girls High School Treeza Town with manicured green lawns",
+    "caption": "Our serene, secure, and green campus located in the heart of Treeza Town, established in 1968.",
+    "span": "tall"
+  },
+  {
+    "id": "gal-2",
+    "title": "Central Heritage Library & Silent Study Hall",
+    "category": "classrooms",
+    "categoryLabel": "Classrooms",
+    "image": "assets/images/gallery/academics-1.jpg",
+    "alt": "Bright and spacious school library with extensive bookshelves, study carrels, and reading tables",
+    "caption": "Housing over 15,000 academic volumes, scientific journals, literary classics, and quiet collaborative study alcoves.",
+    "span": "wide"
+  },
+  {
+    "id": "gal-3",
+    "title": "High Achievers & Matriculation Honor Roll",
+    "category": "students",
+    "categoryLabel": "Students",
+    "image": "assets/images/gallery/academics-2.jpg",
+    "alt": "Sacred Heart high school students receiving academic awards and certificates for matriculation board honors",
+    "caption": "Prize distribution ceremony honoring position holders, medalists, and academic star performers in Lahore Board exams.",
+    "span": "normal"
+  },
+  {
+    "id": "gal-4",
+    "title": "Advanced Physics & Chemistry Laboratories",
+    "category": "classrooms",
+    "categoryLabel": "Classrooms",
+    "image": "assets/images/gallery/science-1.jpg",
+    "alt": "Students conducting chemical titrations and physics experiments in a modern laboratory",
+    "caption": "Students performing hands-on titrations, optics experiments, and circuit modeling under expert faculty supervision.",
+    "span": "tall"
+  },
+  {
+    "id": "gal-5",
+    "title": "Annual Athletics Meet & Track Championship",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "image": "assets/images/gallery/sports-1.jpg",
+    "alt": "Track sprint championship with students racing on the athletics ground of Sacred Heart School",
+    "caption": "Inter-house 100m sprint, high jump, badminton matches, and championship trophy celebrations.",
+    "span": "wide"
+  },
+  {
+    "id": "gal-6",
+    "title": "Interactive STEM & Computer Learning Center",
+    "category": "classrooms",
+    "categoryLabel": "Classrooms",
+    "image": "assets/images/gallery/science-2.jpg",
+    "alt": "Computer lab equipped with modern desktop workstations and interactive smart boards",
+    "caption": "Equipped with modern PCs, interactive smart boards, coding platforms, and digital learning tools.",
+    "span": "normal"
+  },
+  {
+    "id": "gal-7",
+    "title": "Senior Girl Guides Scout Training Camp",
+    "category": "activities",
+    "categoryLabel": "Activities",
+    "image": "assets/images/gallery/activities-3.jpg",
+    "alt": "Senior Girl Guides in uniform practicing outdoor survival, knot tying, and first aid techniques",
+    "caption": "First-aid, outdoor survival training, knot tying, and community service initiatives led by senior guides.",
+    "span": "tall"
+  },
+  {
+    "id": "gal-8",
+    "title": "Treeza Town Campus Quadrangle & Courtyard",
+    "category": "school",
+    "categoryLabel": "School",
+    "image": "assets/images/school/campus-main.jpg",
+    "alt": "Spacious main courtyard and colonnade verandas of Sacred Heart Girls High School",
+    "caption": "Secure brick architecture surrounded by shaded verandas and open gathering spaces for student assemblies.",
+    "span": "wide"
+  },
+  {
+    "id": "gal-9",
+    "title": "Fine Arts & Traditional Calligraphy Exhibition",
+    "category": "activities",
+    "categoryLabel": "Activities",
+    "image": "assets/images/gallery/activities-1.jpg",
+    "alt": "Art exhibition displaying student canvas paintings, watercolors, and Islamic calligraphy pieces",
+    "caption": "Art studio showcases featuring oil paintings, watercolor landscapes, miniature art, and traditional calligraphy.",
+    "span": "normal"
+  },
+  {
+    "id": "gal-10",
+    "title": "Morning Assembly & Value Reflection",
+    "category": "school",
+    "categoryLabel": "School",
+    "image": "assets/images/gallery/campus-2.jpg",
+    "alt": "Students gathered in the central courtyard during morning prayer assembly and anthem",
+    "caption": "Students gathered for morning reflection, national anthem, news presentations, and moral thoughts for the day.",
+    "span": "tall"
+  },
+  {
+    "id": "gal-11",
+    "title": "Annual Parents Day & Cultural Gala",
+    "category": "events",
+    "categoryLabel": "Events",
+    "image": "assets/images/hero/hero-bg.jpg",
+    "alt": "School auditorium hall prepared for Annual Parents Day and theatrical performance",
+    "caption": "Our hallmark annual festival featuring drama tableaus, guest of honor keynote, and merit medal distributions.",
+    "span": "wide"
+  },
+  {
+    "id": "gal-12",
+    "title": "School Choir & Music Performance",
+    "category": "activities",
+    "categoryLabel": "Activities",
+    "image": "assets/images/gallery/activities-2.jpg",
+    "alt": "Sacred Heart vocal choir performing classical hymns and patriotic anthems",
+    "caption": "Choral hymns, classical melodies, and acoustic performances presented during school festivals.",
+    "span": "normal"
+  },
+  {
+    "id": "gal-13",
+    "title": "Student Council Prefects & Class Monitress Team",
+    "category": "students",
+    "categoryLabel": "Students",
+    "image": "assets/images/hero/hero-students.jpg",
+    "alt": "Student council prefects in uniform representing academic leadership and discipline",
+    "caption": "Elected student leaders championing peer mentorship, campus environmental cleanliness, and morning assembly order.",
+    "span": "tall"
+  },
+  {
+    "id": "gal-14",
+    "title": "Science Fair Working Model Presentations",
+    "category": "events",
+    "categoryLabel": "Events",
+    "image": "assets/images/gallery/science-3.jpg",
+    "alt": "Students demonstrating solar energy and water filtration science projects to visiting judges",
+    "caption": "Students demonstrating solar energy conversion and water filtration prototypes during the Annual Science Fair.",
+    "span": "wide"
+  },
+  {
+    "id": "gal-15",
+    "title": "Inter-House Badminton & Sports Tournament",
+    "category": "sports",
+    "categoryLabel": "Sports",
+    "image": "assets/images/gallery/activities-4.jpg",
+    "alt": "Girls participating in outdoor sports games during the inter-house championship",
+    "caption": "Promoting physical fitness, sportsmanship, and teamwork through annual multi-sport house tournaments.",
+    "span": "normal"
+  },
+  {
+    "id": "gal-16",
+    "title": "Treeza Town Clean & Green Environment Rally",
+    "category": "events",
+    "categoryLabel": "Events",
+    "image": "assets/images/gallery/activities-4.jpg",
+    "alt": "Students participating in community environmental cleanliness and tree planting drive",
+    "caption": "Student volunteers raising environmental consciousness and distributing plant saplings in the local township.",
+    "span": "tall"
+  }
+]
